@@ -1,0 +1,130 @@
+:root {
+	font-family: system-ui, Inter, Avenir, Ubuntu, "Segoe UI", Helvetica, Arial, sans-serif;
+	line-height: 1.5;
+	font-weight: 400;
+
+	color-scheme: dark;
+	color: rgba(255, 255, 255, 0.87);
+	background-color: #16171d;
+
+	--theme-colour: #535bf2;
+
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+}
+
+main {
+	margin-top: 5rem;
+	margin-left: 5rem;
+	width: 50%;
+}
+
+a {
+	font-weight: 500;
+	color: #a0a5ff;
+	text-decoration: inherit;
+}
+
+a:hover {
+	transition: .1s;
+	color: #b5b7ff;
+}
+
+body {
+	margin: 0;
+	min-height: 100vh;
+}
+
+h1 {
+	font-size: 4em;
+	line-height: 1;
+}
+
+p {
+	font-size: 1.2em;
+}
+
+.particle {
+	width: 5rem;
+	height: 5rem;
+	margin-left: -.375rem;
+	margin-top: -.375rem;
+	mix-blend-mode: plus-lighter;
+	box-shadow: 0 0 1em 0 #535bf2,0 0 5em 0 #535bf2;
+	background-color: var(--theme-colour);
+}
+
+.background_animation {
+	position: fixed;
+	z-index: -1;
+	top: 0;
+	right: 20%;
+	filter: blur(50px);
+	height: 100vh;
+}
+
+.projects {
+	display: flex;
+	gap: 1rem;
+}
+
+.card {
+	width: 33.3%;
+	color: rgba(255, 255, 255, 0.87);
+}
+
+.card img {
+	width: 100%;
+}
+
+.card_details {
+	padding: 0 1rem;
+}
+
+.card, .small_card {
+	border: 1px solid #3b3440;
+	color: rgba(255, 255, 255, 0.87);
+}
+
+.small_card {
+	display: flex;
+}
+
+.card_text_bg {
+	background-color: var(--theme-colour);
+	padding: 1rem;
+	font-size: 1.5rem;
+}
+
+img {
+	max-width: 100%;
+}
+
+@media (max-width: 1440px) {
+	.background_animation {
+		right: 5%;
+	}
+}
+
+@media (max-width: 1000px) {
+	main {
+		width: 80%;
+		margin: 0 auto;
+	}
+	.background_animation {
+		right: -5%;
+		filter: blur(50px) brightness(50%);
+	}
+}
+
+@media (max-width: 640px) {
+	.projects {
+		display: block;
+	}
+
+	.card {
+		display: block;
+		width: unset;
+	}
+}
